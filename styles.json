@@ -1,0 +1,40 @@
+{
+    "boundary-hyattsville": {
+        "style": {
+            "fillColor": "#d281d8",
+            "fillOpacity": 0.4,
+            "color": "#b1b1b1",
+            "weight": 1
+        }
+    },
+    "boundary-pgp": {
+        "style": {
+            "fillColor": "#94c2d8",
+            "fillOpacity": 0.4,
+            "color": "#0094d8",
+            "weight": 2
+        }
+    },
+    "trails-pgc": {
+        "names": [
+            "Northwest Branch Trail",
+            "Northeast Branch Trail",
+            "Rhode Island Avenue Trolley Trail",
+            "Anacostia River Trail",
+            "Paint Branch Trail"
+        ],
+        "style": {
+            "color": "#ff5a96",
+            "weight": 3.5
+        }
+    },
+    "trails-moco": {
+        "names": [
+            "Sligo Creek Trail"
+        ],
+        "style": {
+            "color": "#ff5a96",
+            "weight": 3.5
+        }
+    }
+}

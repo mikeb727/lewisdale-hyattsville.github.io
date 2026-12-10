@@ -1,0 +1,762 @@
+{
+    "type": "FeatureCollection",
+    "name": "routing_starts",
+    "crs": {
+        "type": "name",
+        "properties": {
+            "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+        }
+    },
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Soho/Ganton",
+                "nhood": "pg_plaza",
+                "foot_diff": 13.728571,
+                "bike_diff": 3.471538,
+                "travel_times_foot_highview": "546.1",
+                "travel_times_foot_lane_manor": "2660.9",
+                "travel_times_foot_heurich": "1707.1",
+                "travel_times_foot_new_trail": "746.1",
+                "travel_times_bike_highview": "546.1",
+                "travel_times_bike_lane_manor": "2681.3",
+                "travel_times_bike_heurich": "1648.7",
+                "travel_times_bike_new_trail": "746.1"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.95900843373505,
+                    38.972413843575339
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Soho/Carnaby",
+                "nhood": "pg_plaza",
+                "foot_diff": 14.561429,
+                "bike_diff": 3.695769,
+                "travel_times_foot_highview": "694.3",
+                "travel_times_foot_lane_manor": "2456.9",
+                "travel_times_foot_heurich": "1913.6",
+                "travel_times_foot_new_trail": "894.3",
+                "travel_times_bike_highview": "694.3",
+                "travel_times_bike_lane_manor": "2477.3",
+                "travel_times_bike_heurich": "1855.2",
+                "travel_times_bike_new_trail": "894.3"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.957474476654468,
+                    38.973460973277
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Highview south end",
+                "nhood": "pg_plaza",
+                "foot_diff": 26.957143,
+                "bike_diff": 7.032692,
+                "travel_times_foot_highview": "21.9",
+                "travel_times_foot_lane_manor": "3129.2",
+                "travel_times_foot_heurich": "2108.9",
+                "travel_times_foot_new_trail": "221.9",
+                "travel_times_bike_highview": "21.9",
+                "travel_times_bike_lane_manor": "3149.7",
+                "travel_times_bike_heurich": "2050.4",
+                "travel_times_bike_new_trail": "221.9"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.963261111494973,
+                    38.97275804069465
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Highview far north",
+                "nhood": "pg_plaza",
+                "foot_diff": 24.818571,
+                "bike_diff": 6.457308,
+                "travel_times_foot_highview": "658.7",
+                "travel_times_foot_lane_manor": "3616.4",
+                "travel_times_foot_heurich": "2596",
+                "travel_times_foot_new_trail": "858.7",
+                "travel_times_bike_highview": "658.7",
+                "travel_times_bike_lane_manor": "3636.8",
+                "travel_times_bike_heurich": "2537.6",
+                "travel_times_bike_new_trail": "858.7"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.963148870732979,
+                    38.975603662652325
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Highview/Gumwood",
+                "nhood": "pg_plaza",
+                "foot_diff": 24.818571,
+                "bike_diff": 6.457308,
+                "travel_times_foot_highview": "429.8",
+                "travel_times_foot_lane_manor": "3387.5",
+                "travel_times_foot_heurich": "2367.1",
+                "travel_times_foot_new_trail": "629.8",
+                "travel_times_bike_highview": "429.8",
+                "travel_times_bike_lane_manor": "3407.9",
+                "travel_times_bike_heurich": "2308.7",
+                "travel_times_bike_new_trail": "629.8"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.964208922373999,
+                    38.97626778624317
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "America/Liberty",
+                "nhood": "pg_plaza",
+                "foot_diff": 1.358571,
+                "bike_diff": 0.192308,
+                "travel_times_foot_highview": "1599.6",
+                "travel_times_foot_lane_manor": "2862",
+                "travel_times_foot_heurich": "1894.7",
+                "travel_times_foot_new_trail": "1799.6",
+                "travel_times_bike_highview": "1609.8",
+                "travel_times_bike_lane_manor": "2862.9",
+                "travel_times_bike_heurich": "1859.8",
+                "travel_times_bike_new_trail": "1809.8"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.952206443824309,
+                    38.967441546266855
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "America/Toledo",
+                "nhood": "pg_plaza",
+                "foot_diff": 8.784286,
+                "bike_diff": 1.921538,
+                "travel_times_foot_highview": "1330",
+                "travel_times_foot_lane_manor": "2592.4",
+                "travel_times_foot_heurich": "2144.9",
+                "travel_times_foot_new_trail": "1530",
+                "travel_times_bike_highview": "1333.7",
+                "travel_times_bike_lane_manor": "2590",
+                "travel_times_bike_heurich": "2033.3",
+                "travel_times_bike_new_trail": "1533.7"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.9520505538771,
+                    38.969899540443024
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Belcrest/Melville",
+                "nhood": "pg_plaza",
+                "foot_diff": 9.56,
+                "bike_diff": 2.479615,
+                "travel_times_foot_highview": "1085.5",
+                "travel_times_foot_lane_manor": "2311.7",
+                "travel_times_foot_heurich": "1954.7",
+                "travel_times_foot_new_trail": "1285.5",
+                "travel_times_bike_highview": "1059.5",
+                "travel_times_bike_lane_manor": "2292.9",
+                "travel_times_bike_heurich": "1904.2",
+                "travel_times_bike_new_trail": "1259.5"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.953658570861506,
+                    38.971142812667289
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Toledo/Northwest",
+                "nhood": "pg_plaza",
+                "foot_diff": 9.951429,
+                "bike_diff": 2.454231,
+                "travel_times_foot_highview": "617.1",
+                "travel_times_foot_lane_manor": "2706.3",
+                "travel_times_foot_heurich": "1513.7",
+                "travel_times_foot_new_trail": "817.1",
+                "travel_times_bike_highview": "617.1",
+                "travel_times_bike_lane_manor": "2728.1",
+                "travel_times_bike_heurich": "1455.2",
+                "travel_times_bike_new_trail": "817.1"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.958778845398783,
+                    38.971093247496789
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Toledo/Toledo",
+                "nhood": "pg_plaza",
+                "foot_diff": 4.332857,
+                "bike_diff": 1.146923,
+                "travel_times_foot_highview": "813.7",
+                "travel_times_foot_lane_manor": "2900.7",
+                "travel_times_foot_heurich": "1317",
+                "travel_times_foot_new_trail": "1013.7",
+                "travel_times_bike_highview": "798.5",
+                "travel_times_bike_lane_manor": "2909.5",
+                "travel_times_bike_heurich": "1296.7",
+                "travel_times_bike_new_trail": "998.5"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.960536241215195,
+                    38.970330497032059
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Belcrest Plaza southeast",
+                "nhood": "pg_plaza",
+                "foot_diff": 8.611429,
+                "bike_diff": 2.747308,
+                "travel_times_foot_highview": "1106.5",
+                "travel_times_foot_lane_manor": "2449.9",
+                "travel_times_foot_heurich": "1909.3",
+                "travel_times_foot_new_trail": "1306.5",
+                "travel_times_bike_highview": "1118",
+                "travel_times_bike_lane_manor": "2562",
+                "travel_times_bike_heurich": "2032.3",
+                "travel_times_bike_new_trail": "1318"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.954927673242182,
+                    38.970556866367033
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Belcrest Plaza southwest",
+                "nhood": "pg_plaza",
+                "foot_diff": 6.645714,
+                "bike_diff": 1.625769,
+                "travel_times_foot_highview": "937.5",
+                "travel_times_foot_lane_manor": "2726.3",
+                "travel_times_foot_heurich": "1602.7",
+                "travel_times_foot_new_trail": "1137.5",
+                "travel_times_bike_highview": "978.8",
+                "travel_times_bike_lane_manor": "2727.7",
+                "travel_times_bike_heurich": "1601.5",
+                "travel_times_bike_new_trail": "1178.8"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.957945634575836,
+                    38.970634233008681
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Belcrest Plaza far northeast",
+                "nhood": "pg_plaza",
+                "foot_diff": 18.14,
+                "bike_diff": 4.659231,
+                "travel_times_foot_highview": "849.5",
+                "travel_times_foot_lane_manor": "2958.5",
+                "travel_times_foot_heurich": "2319.3",
+                "travel_times_foot_new_trail": "1049.5",
+                "travel_times_bike_highview": "849.5",
+                "travel_times_bike_lane_manor": "2978.9",
+                "travel_times_bike_heurich": "2260.9",
+                "travel_times_bike_new_trail": "1049.5"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.960352157548826,
+                    38.975233750669176
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "The Dean",
+                "nhood": "pg_plaza",
+                "foot_diff": 20.721429,
+                "bike_diff": 5.354231,
+                "travel_times_foot_highview": "240.1",
+                "travel_times_foot_lane_manor": "2911",
+                "travel_times_foot_heurich": "1890.6",
+                "travel_times_foot_new_trail": "440.1",
+                "travel_times_bike_highview": "240.1",
+                "travel_times_bike_lane_manor": "2931.4",
+                "travel_times_bike_heurich": "1832.2",
+                "travel_times_bike_new_trail": "440.1"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.961514937341448,
+                    38.973141897993791
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Belcrest Plaza northwest",
+                "nhood": "pg_plaza",
+                "foot_diff": 18.14,
+                "bike_diff": 4.659231,
+                "travel_times_foot_highview": "618.6",
+                "travel_times_foot_lane_manor": "2769.3",
+                "travel_times_foot_heurich": "2088.4",
+                "travel_times_foot_new_trail": "818.6",
+                "travel_times_bike_highview": "618.6",
+                "travel_times_bike_lane_manor": "2789.7",
+                "travel_times_bike_heurich": "2030",
+                "travel_times_bike_new_trail": "818.6"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.960169572292145,
+                    38.973829227831359
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Toledo Place far south",
+                "nhood": "pg_plaza",
+                "foot_diff": 4.154286,
+                "bike_diff": 1.145,
+                "travel_times_foot_highview": "1173.8",
+                "travel_times_foot_lane_manor": "3260.7",
+                "travel_times_foot_heurich": "1664.6",
+                "travel_times_foot_new_trail": "1373.8",
+                "travel_times_bike_highview": "1150.5",
+                "travel_times_bike_lane_manor": "3261.4",
+                "travel_times_bike_heurich": "1648.2",
+                "travel_times_bike_new_trail": "1350.5"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.962986166303992,
+                    38.969244470094772
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Toledo Place far north",
+                "nhood": "pg_plaza",
+                "foot_diff": 4.468571,
+                "bike_diff": 1.145,
+                "travel_times_foot_highview": "1122.4",
+                "travel_times_foot_lane_manor": "3209.4",
+                "travel_times_foot_heurich": "1635.2",
+                "travel_times_foot_new_trail": "1322.4",
+                "travel_times_bike_highview": "1255.1",
+                "travel_times_bike_lane_manor": "3366",
+                "travel_times_bike_heurich": "1752.8",
+                "travel_times_bike_new_trail": "1455.1"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.961495053214605,
+                    38.972697576876421
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Toledo Place center",
+                "nhood": "pg_plaza",
+                "foot_diff": 4.467143,
+                "bike_diff": 1.145,
+                "travel_times_foot_highview": "1058.3",
+                "travel_times_foot_lane_manor": "3145.2",
+                "travel_times_foot_heurich": "1571",
+                "travel_times_foot_new_trail": "1258.3",
+                "travel_times_bike_highview": "1071.5",
+                "travel_times_bike_lane_manor": "3182.4",
+                "travel_times_bike_heurich": "1569.2",
+                "travel_times_bike_new_trail": "1271.5"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.96201146136751,
+                    38.971167215616056
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Belcrest Hills",
+                "nhood": "pg_plaza",
+                "foot_diff": 15.278571,
+                "bike_diff": 3.881154,
+                "travel_times_foot_highview": "463.1",
+                "travel_times_foot_lane_manor": "2808.8",
+                "travel_times_foot_heurich": "1732.6",
+                "travel_times_foot_new_trail": "663.1",
+                "travel_times_bike_highview": "465.1",
+                "travel_times_bike_lane_manor": "2829.2",
+                "travel_times_bike_heurich": "1674.2",
+                "travel_times_bike_new_trail": "665.1"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.960256964888359,
+                    38.972294984491178
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Carnaby/Stella Blue east",
+                "nhood": "pg_plaza",
+                "foot_diff": 13.032857,
+                "bike_diff": 3.587308,
+                "travel_times_foot_highview": "1019.4",
+                "travel_times_foot_lane_manor": "2131.7",
+                "travel_times_foot_heurich": "2213.3",
+                "travel_times_foot_new_trail": "1219.4",
+                "travel_times_bike_highview": "1019.4",
+                "travel_times_bike_lane_manor": "2152.1",
+                "travel_times_bike_heurich": "2159.1",
+                "travel_times_bike_new_trail": "1219.4"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.953734310330361,
+                    38.973396377159688
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Mode",
+                "nhood": "pg_plaza",
+                "foot_diff": -5.404286,
+                "bike_diff": -1.431923,
+                "travel_times_foot_highview": "1197.2",
+                "travel_times_foot_lane_manor": "3284.2",
+                "travel_times_foot_heurich": "1018.9",
+                "travel_times_foot_new_trail": "1397.2",
+                "travel_times_bike_highview": "1177.1",
+                "travel_times_bike_lane_manor": "2862.5",
+                "travel_times_bike_heurich": "1004.8",
+                "travel_times_bike_new_trail": "1377.1"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.962590790960618,
+                    38.967521391296316
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "America/Constitution",
+                "nhood": "pg_plaza",
+                "foot_diff": 6.321429,
+                "bike_diff": 1.535385,
+                "travel_times_foot_highview": "1429.3",
+                "travel_times_foot_lane_manor": "2692.3",
+                "travel_times_foot_heurich": "2071.8",
+                "travel_times_foot_new_trail": "1629.3",
+                "travel_times_bike_highview": "1435.2",
+                "travel_times_bike_lane_manor": "2688.4",
+                "travel_times_bike_heurich": "2034.4",
+                "travel_times_bike_new_trail": "1635.2"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.95207253200337,
+                    38.968987192950053
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Gumwood south end",
+                "nhood": "uhills",
+                "foot_diff": -23.868571,
+                "bike_diff": -6.327308,
+                "travel_times_foot_highview": "2937.4",
+                "travel_times_foot_lane_manor": "1466.6",
+                "travel_times_foot_heurich": "3555",
+                "travel_times_foot_new_trail": "3137.4",
+                "travel_times_bike_highview": "2917.7",
+                "travel_times_bike_lane_manor": "1472.6",
+                "travel_times_bike_heurich": "3561",
+                "travel_times_bike_new_trail": "3117.7"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.964345087491253,
+                    38.976900744787883
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Gumwood/Stanford",
+                "nhood": "uhills",
+                "foot_diff": -23.868571,
+                "bike_diff": -6.327308,
+                "travel_times_foot_highview": "2450.4",
+                "travel_times_foot_lane_manor": "979.6",
+                "travel_times_foot_heurich": "3068.1",
+                "travel_times_foot_new_trail": "2650.4",
+                "travel_times_bike_highview": "2430.7",
+                "travel_times_bike_lane_manor": "985.6",
+                "travel_times_bike_heurich": "3074.1",
+                "travel_times_bike_new_trail": "2630.7"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.960110471972087,
+                    38.979369693097254
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Wells/Purdue",
+                "nhood": "uhills",
+                "foot_diff": -24.692857,
+                "bike_diff": -6.512308,
+                "travel_times_foot_highview": "2336.2",
+                "travel_times_foot_lane_manor": "807.7",
+                "travel_times_foot_heurich": "2896.1",
+                "travel_times_foot_new_trail": "2536.2",
+                "travel_times_bike_highview": "2305.8",
+                "travel_times_bike_lane_manor": "812.6",
+                "travel_times_bike_heurich": "2901",
+                "travel_times_bike_new_trail": "2505.8"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.957840229123988,
+                    38.981304108294069
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Sentinel/Herald",
+                "nhood": "pg_plaza",
+                "foot_diff": -10.49,
+                "bike_diff": -2.679615,
+                "travel_times_foot_highview": "1508.6",
+                "travel_times_foot_lane_manor": "3453.5",
+                "travel_times_foot_heurich": "974.3",
+                "travel_times_foot_new_trail": "1708.6",
+                "travel_times_bike_highview": "1459.7",
+                "travel_times_bike_lane_manor": "3057.7",
+                "travel_times_bike_heurich": "963",
+                "travel_times_bike_new_trail": "1659.7"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.960692998880134,
+                    38.965840300773429
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Mosaic",
+                "nhood": "pg_plaza",
+                "foot_diff": -3.331429,
+                "bike_diff": -1.170769,
+                "travel_times_foot_highview": "1724.3",
+                "travel_times_foot_lane_manor": "3005.7",
+                "travel_times_foot_heurich": "1691.1",
+                "travel_times_foot_new_trail": "1924.3",
+                "travel_times_bike_highview": "1767.2",
+                "travel_times_bike_lane_manor": "3000.6",
+                "travel_times_bike_heurich": "1662.8",
+                "travel_times_bike_new_trail": "1967.2"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.953945197534267,
+                    38.964950336941072
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Nicholson/30a",
+                "nhood": "qc",
+                "foot_diff": -24.478571,
+                "bike_diff": -6.869615,
+                "travel_times_foot_highview": "2336.7",
+                "travel_times_foot_lane_manor": "2937",
+                "travel_times_foot_heurich": "823.2",
+                "travel_times_foot_new_trail": "2536.7",
+                "travel_times_bike_highview": "2378.5",
+                "travel_times_bike_lane_manor": "2887.1",
+                "travel_times_bike_heurich": "792.4",
+                "travel_times_bike_new_trail": "2578.5"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.966515940442449,
+                    38.962398761354933
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Madison/31p",
+                "nhood": "qc",
+                "foot_diff": -15.372857,
+                "bike_diff": -4.435385,
+                "travel_times_foot_highview": "2127.9",
+                "travel_times_foot_lane_manor": "3386.5",
+                "travel_times_foot_heurich": "1251.8",
+                "travel_times_foot_new_trail": "2327.9",
+                "travel_times_bike_highview": "2223.5",
+                "travel_times_bike_lane_manor": "3364.9",
+                "travel_times_bike_heurich": "1270.3",
+                "travel_times_bike_new_trail": "2423.5"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.962882323886873,
+                    38.961969758737183
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "name": "Madison/33a",
+                "nhood": "qc",
+                "foot_diff": -13.327143,
+                "bike_diff": -4.518462,
+                "travel_times_foot_highview": "2097.9",
+                "travel_times_foot_lane_manor": "3499.8",
+                "travel_times_foot_heurich": "1365",
+                "travel_times_foot_new_trail": "2297.9",
+                "travel_times_bike_highview": "2304.7",
+                "travel_times_bike_lane_manor": "3424.6",
+                "travel_times_bike_heurich": "1329.9",
+                "travel_times_bike_new_trail": "2504.7"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -76.961872696547559,
+                    38.960636883545412
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- <a href="https://commons.wikimedia.org/wiki/File:Icons8_warning_sign_2.svg">Icons8</a>, <a href="http://opensource.org/licenses/mit-license.php">MIT</a>, via Wikimedia Commons -->
+<svg
+   viewBox="0 0 48 48"
+   version="1.1"
+   id="svg2"
+   sodipodi:docname="Icons8 warning sign 2.svg"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs2" />
+  <sodipodi:namedview
+     id="namedview2"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="17.3125"
+     inkscape:cx="24"
+     inkscape:cy="24"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2" />
+  <path
+     fill="#ffc107"
+     d="M 2.3800405,38.619598 21.717094,6.6983485 c 1.074465,-1.7224647 3.625629,-1.7224647 4.565648,0 L 45.619795,38.619598 C 46.69426,40.340962 45.352006,42.5935 43.337523,42.5935 H 4.6634152 c -2.0144831,0 -3.3578391,-2.252538 -2.2833747,-3.973902"
+     style="stroke-width:1.33368;fill:#ff9800;fill-opacity:1"
+     id="path1" />
+  <path
+     fill="#263238"
+     d="m 21.761175,35.787394 c 0,-0.297546 0,-0.596195 0.150976,-0.894844 0.152078,-0.297546 0.303054,-0.447422 0.45403,-0.746071 0.150976,-0.297546 0.45403,-0.297546 0.755982,-0.447422 0.301952,-0.148773 0.605006,-0.148773 0.906958,-0.148773 0.301953,0 0.755983,0 1.057935,0.148773 0.303054,0.149876 0.606108,0.298649 0.755982,0.447422 0.150976,0.149876 0.303054,0.447423 0.45403,0.746071 0.150976,0.297547 0.150976,0.596196 0.150976,0.894844 0,0.297547 0,0.596196 -0.150976,0.894844 -0.150976,0.297547 -0.303054,0.447422 -0.45403,0.744969 -0.150976,0.297547 -0.452928,0.297547 -0.755982,0.447422 -0.301952,0.149876 -0.603904,0.149876 -1.057935,0.149876 -0.45403,0 -0.755982,0 -0.906958,-0.149876 -0.150976,-0.148773 -0.605006,-0.297546 -0.755982,-0.447422 -0.150976,-0.148773 -0.301952,-0.447422 -0.45403,-0.744969 -0.150976,-0.298648 -0.150976,-0.597297 -0.150976,-0.894844 M 25.994014,31.1644 H 22.517157 L 21.912151,16.55045 h 4.535893 z"
+     style="stroke-width:1.50152;fill:#ffffff;fill-opacity:1"
+     id="path2" />
+</svg>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.5/dist/leaflet.css">
+    <script type="importmap">
+        {"imports": {"leaflet": "https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.5/dist/leaflet.js"}}
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Build the Lewisdale&ndash;Hyattsville Connector Trail</title>
+</head>
+
+<body>
+    <h1 class="text-5xl text-center">Build the Lewisdale&ndash;Hyattsville Connector Trail</h1>
+    <p class="text-xl text-center">A small connection can make a big difference. Let's make it happen.</p>
+    <h2 class="text-2xl font-bold uppercase">Background</h2>
+    <p class="text-base">In 2016, Prince George's County officials identified re-establishing a connection between
+        Lewisdale and the Prince George's Plaza Transit District as key to encouraging bike travel in the area. Ten
+        years later, the connection remains unbuilt.</p>
+    <h2 class="text-2xl font-bold uppercase">The History</h2>
+    <p>To be added.</p>
+    <h2 class="text-2xl font-bold uppercase">The Neighborhood</h2>
+    <div class="columns-2">
+        <div>
+            <h3 class="text-lg font-bold">Prince George's Plaza Transit District</h3>
+            <p class="text-base">The Prince George's Plaza Transit District is bounded to the west by the
+                Northwest Branch stream, to the south by the Metrorail Green Line, to the east roughly by Queens Chapel
+                Road and Adelphi
+                Road, and to the north by the Northwestern High School campus. At the western edge, it's at most a
+                1.5-mile walk or bike ride to the Northwest Branch Trail.</p>
+        </div>
+        <div id="map-neighborhood" style="height: 500px"></div>
+    </div>
+    <h2 class="text-2xl font-bold uppercase">The Idea</h2>
+    <p>To be added.</p>
+    <h2 class="text-2xl font-bold uppercase">The Benefits</h2>
+    <div class="columns-2">
+        <div>
+            <h3 class="text-lg font-bold">Save time</h3>
+            <p class="text-base">Building this short trail would shorten travel times on foot from the neighborhood to the trail one-way by up to
+                30 minutes in the most extreme case and eliminate a major roadway crossing for people walking and
+                biking, improving safety.</p>
+        </div>
+        <div id="map-time" style="height: 500px"></div>
+    </div>
+    <script type="module">
+        import * as L from 'leaflet';
+
+        const geometry_master = {};
+        const geometry_layers =
+            [
+                'boundary-hyattsville',
+                'trails-pgc',
+                'trails-moco',
+                'boundary-pgp',
+                'routing-starts',
+                'current-hazards'
+            ];
+        for (let l of geometry_layers) {
+            geometry_master[l] = await (await fetch(`${l}.geojson`)).json();
+        };
+
+        const style_master = await (await fetch('styles.json')).json();
+
+        const map = new L.LeafletMap('map-neighborhood').setView([38.968257, -76.957461], 15);
+        const mapTime = new L.LeafletMap('map-time').setView([38.968257, -76.957461], 15);
+        const tiles = new L.TileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            maxZoom: 19,
+            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+        }).addTo(map);
+        const tilesTime = new L.TileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            maxZoom: 19,
+            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+        })
+        tilesTime.addTo(mapTime);
+
+        new L.GeoJSON(geometry_master["boundary-hyattsville"], { "style": style_master["boundary-hyattsville"]["style"] }).addTo(map);
+        new L.GeoJSON(geometry_master["boundary-pgp"], { "style": style_master["boundary-pgp"]["style"] }).addTo(map);
+        new L.GeoJSON(geometry_master["trails-pgc"], {
+            "style": style_master["trails-pgc"]["style"],
+            filter(feature) {
+                return style_master["trails-pgc"]["names"].includes(feature.properties.NAME)
+            },
+        }).addTo(map);
+        new L.GeoJSON(geometry_master["trails-moco"], {
+            "style": style_master["trails-moco"]["style"],
+            filter(feature) {
+                return style_master["trails-moco"]["names"].includes(feature.properties.TRAIL_NAME)
+            }
+        }).addTo(map);
+    </script>
+</body>
+
+</html>
