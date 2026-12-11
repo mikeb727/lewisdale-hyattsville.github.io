@@ -1,8 +1,100 @@
 {
-"type": "FeatureCollection",
-"name": "current-hazards",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"id":null,"desc":"Crossing East-West Highway"},"geometry":{"type":"MultiPoint","coordinates":[[-76.962415529064756,38.967208012578368]]}}
-]
+    "type": "FeatureCollection",
+    "name": "current-hazards",
+    "crs": {
+        "type": "name",
+        "properties": {
+            "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+        }
+    },
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "desc": "East-West Highway is six lanes wide at Toledo Terrace, with a 35 mph speed limit and many drivers exceeding this.",
+                "name": "Crossing East-West Highway",
+                "img-name": "crossing-east-west.jpg"
+            },
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        -76.962415529064756,
+                        38.967208012578368
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "desc": "Adelphi Road has no protected bike lane. Signage encourages people riding bikes to take the rightmost lane, which is beyond the comfort level of most cyclists. Using parallel streets to the east in University Park is a safer alternative, but adds travel time.",
+                "name": "Adelphi Road \"bike lane\""
+            },
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        -76.952773701261762,
+                        38.976737805885051
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "desc": "In the mid 2010s, the Highview Terrace Apartments management constructed a fence at the northern end of their property, preventing passage by pedestrians. The route uphill from the end of Gumwood Drive would be considerably shorter than either current-day path available.",
+                "name": "Highview Terrace gate"
+            },
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        -76.964373251798392,
+                        38.976647010814212
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "desc": "This stone bridge across the Northwest Branch was destroyed in either 1993 or early 1994 as determined from aerial imagery records. Replacing it will be essential to reestablishing the connection.",
+                "name": "Bridge out"
+            },
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        -76.964617575152573,
+                        38.97212005891852
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": null,
+                "desc": "This sidewalk is part of the current shortest southerly path to the Northwest Branch Trail. Cyclists can use it, but the sidewalk is uneven and designed for pedestrians, as opposed to as a shared-use path.",
+                "name": "East-West Highway sidewalk",
+                "img-name": "east-west-sidewalk.jpg"
+
+            },
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        -76.964347620792879,
+                        38.966976333814323
+                    ]
+                ]
+            }
+        }
+    ]
 }
