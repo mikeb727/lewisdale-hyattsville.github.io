@@ -5,48 +5,85 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.5/dist/leaflet.css">
+    <link rel="stylesheet" href="main.css">
     <script type="importmap">
         {"imports": {"leaflet": "https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.5/dist/leaflet.js"}}
     </script>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
     <title>Build the Lewisdale&ndash;Hyattsville Connector Trail</title>
 </head>
 
 <body>
-    <h1 class="text-5xl text-center">Build the Lewisdale&ndash;Hyattsville Connector Trail</h1>
-    <p class="text-xl text-center">A small connection can make a big difference. Let's make it happen.</p>
-    <h2 class="text-2xl font-bold uppercase">Background</h2>
-    <p class="text-base">In 2016, Prince George's County officials identified re-establishing a connection between
-        Lewisdale and the Prince George's Plaza Transit District as key to encouraging bike travel in the area. Ten
-        years later, the connection remains unbuilt.</p>
-    <h2 class="text-2xl font-bold uppercase">The History</h2>
-    <p>According to aerial imagery, a bridge had existed in the area since the 1930s, before suburbanization came to
-        what would become Lewisdale in the 1940s. It does not appear in aerials from 1994 onward.</p>
-    <h2 class="text-2xl font-bold uppercase">The Neighborhood</h2>
-    <div class="columns-2">
-        <div>
-            <h3 class="text-lg font-bold">Prince George's Plaza Transit District</h3>
-            <p class="text-base">The Prince George's Plaza Transit District is bounded to the west by the
-                Northwest Branch stream, to the south by the Metro Rail Green Line, to the east roughly by Queens Chapel
-                Road and Adelphi
-                Road, and to the north by the Northwestern High School campus. At the western edge, it's at most a
-                1.5-mile walk or bike ride to the Northwest Branch Trail.</p>
-            <p class="text-base">Click the map to read about the obstacles between area residents and the trail.</p>
+    <div class="container-xxl">
+        <div class="row">
+            <div class="col">
+                <h1>Build the Lewisdale&ndash;Hyattsville Connector Trail</h1>
+                <p>A small connection can make a big difference. Let's make it happen.</p>
+                <p>If you live in Hyattsville or northern Prince George's County, now's your chance to help push for greater trail access in your community.</p>
+            </div>
         </div>
-        <div id="map-neighborhood" style="height: 500px"></div>
-    </div>
-    <h2 class="text-2xl font-bold uppercase">The Idea</h2>
-    <p>To be added.</p>
-    <h2 class="text-2xl font-bold uppercase">The Benefits</h2>
-    <div class="columns-2">
-        <div>
-            <h3 class="text-lg font-bold">Save time</h3>
-            <p class="text-base">Building this short trail would shorten travel times on foot from the neighborhood to
-                the trail one-way by up to
-                30 minutes in the most extreme case and eliminate a major roadway crossing for people walking and
-                biking, improving safety.</p>
+        <div class="row">
+            <div class="col">
+                <h2>Background</h2>
+                <p>In 2016, Prince George's County officials identified re-establishing a connection
+                    between
+                    Lewisdale and the Prince George's Plaza Transit District as key to encouraging bike travel in the
+                    area.
+                    Ten
+                    years later, the connection remains unbuilt.</p>
+                <h2>The History</h2>
+                <p>According to aerial imagery, a bridge had existed in the area since the 1930s, before suburbanization
+                    came to
+                    what would become Lewisdale in the 1940s. It does not appear in aerials from 1994 onward.</p>
+            </div>
+            <p>To view a detailed timeline of the history of the area, click below.</p>
+            <div class="accordion">
+                <details class="accordion-item">
+                    <summary class="accordion-header">
+                        Timeline
+                    </summary>
+                <div class="accordion-body">
+                    1944
+                </div>
+                </details>
+            </div>
         </div>
-        <div id="map-time" style="height: 500px"></div>
+        <div class="row">
+            <div class="col-md">
+                <h2>The Neighborhood</h2>
+                <h3>Prince George's Plaza Transit District</h3>
+                <p>The Prince George's Plaza Transit District is bounded to the west by the
+                    Northwest Branch stream, to the south by the Metro Rail Green Line, to the east roughly by Queens
+                    Chapel
+                    Road and Adelphi
+                    Road, and to the north by the Northwestern High School campus. At the western edge, it's at most a
+                    1.5-mile walk or bike ride to the Northwest Branch Trail.</p>
+                <p>Click the map to read about the communities and businesses in the Transit District and the obstacles between residents and the trail.</p>
+            </div>
+            <div class="col-md-7">
+                <div id="map-neighborhood" style="height: 500px"></div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md">
+                <h2>The Benefits</h2>
+                    <h3>Save time</h3>
+                    <p>Building this short trail would shorten travel times on foot from the neighborhood
+                        to
+                        the trail one-way by up to
+                        30 minutes in the most extreme case and eliminate a major roadway crossing for people walking
+                        and
+                        biking, improving safety.</p>
+                </div>
+            
+            <div class="col-md-7">
+                <div id="map-time" style="height: 500px"></div>
+            </div>
+        </div>
     </div>
     <script type="module">
         import * as L from 'leaflet';
@@ -80,7 +117,7 @@
         new L.GeoJSON(geometry_master["boundary-pgp"], { "style": style_master["boundary-pgp"]["style"] }).addTo(map_nhoods);
         new L.GeoJSON(geometry_master["current-hazards"], {
             "onEachFeature": function (feature, layer) {
-                layer.bindPopup(`${feature.properties["img-name"] == null ? "" : `<img src="${feature.properties["img-name"]}"><br/>`}`  + `<b>${feature.properties.name}</b><br/>${feature.properties.desc}`)
+                layer.bindPopup(`${feature.properties["img-name"] == null ? "" : `<img src="${feature.properties["img-name"]}"><br/>`}` + `<b>${feature.properties.name}</b><br/>${feature.properties.desc}`)
             },
             "pointToLayer": function (feature, coords) {
                 return new L.Marker(coords, { "icon": new L.Icon({ "iconUrl": "hazard.svg", "iconSize": [32, 32] }) });

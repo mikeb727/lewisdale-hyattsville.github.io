@@ -1,0 +1,7 @@
+div.leaflet-container {
+    margin: 0.5rem;
+}
+
+.leaflet-popup-content img {
+    width: 100%;
+}
